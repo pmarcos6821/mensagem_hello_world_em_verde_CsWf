@@ -1,0 +1,14 @@
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\bin\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.exe
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\bin\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.deps.json
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\bin\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.runtimeconfig.json
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\bin\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.dll
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\bin\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.pdb
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.AssemblyInfoInputs.cache
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.AssemblyInfo.cs
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.csproj.CoreCompileInputs.cache
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.dll
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\refint\Mensagem_Hello_World_em_verde.dll
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.pdb
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\Mensagem_Hello_World_em_verde.genruntimeconfig.cache
+D:\Projetos\C#\Mensagem_Hello_World_em_verde\obj\Debug\net9.0-windows\ref\Mensagem_Hello_World_em_verde.dll

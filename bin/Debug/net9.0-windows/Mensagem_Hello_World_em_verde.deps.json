@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Mensagem_Hello_World_em_verde/1.0.0": {
+        "runtime": {
+          "Mensagem_Hello_World_em_verde.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mensagem_Hello_World_em_verde/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
